@@ -131,5 +131,14 @@ export const CaseStudies: CollectionConfig = {
         placeholder: "https://example.com/report.pdf",
       },
     },
+    {
+      name: "reportDocument",
+      type: "upload",
+      relationTo: "media",
+      admin: {
+        description:
+          "Upload a report document (PDF, DOC, etc.) - Use this OR Report URL above",
+      },
+    },
   ],
 };

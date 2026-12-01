@@ -50,6 +50,9 @@ export default function CaseStudyDetail({ params }) {
 
   const basePath = region === "uk" ? "/uk" : "";
 
+  // Determine the report link - prioritize uploaded document, then external URL
+  const reportLink = caseStudy?.reportDocument?.url || caseStudy?.reportUrl;
+
   return (
     <div className="lg:mt-[150px] p-10">
       <div className="inline-block bg-white border-2 border-[#E26015] p-2 rounded-3xl">
@@ -138,10 +141,10 @@ export default function CaseStudyDetail({ params }) {
               </div>
 
               {/* Read the Report Button */}
-              {caseStudy.reportUrl && (
+              {reportLink && (
                 <div className="mt-6">
                   <a
-                    href={caseStudy.reportUrl}
+                    href={reportLink}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="flex items-center justify-between gap-2 bg-[#E26015] text-white p-3 rounded-lg hover:bg-[#333] transition-colors duration-300"
@@ -215,10 +218,10 @@ export default function CaseStudyDetail({ params }) {
           </div>
 
           {/* Read the Report Button - After Solution (Left aligned) */}
-          {caseStudy.reportUrl && (
+          {reportLink && (
             <div className="mt-6 w-full lg:w-[80%]">
               <a
-                href={caseStudy.reportUrl}
+                href={reportLink}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center justify-between gap-3 bg-[#E26015] text-white px-6 py-4 rounded-lg hover:bg-[#333] transition-colors duration-300"
