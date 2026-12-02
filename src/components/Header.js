@@ -854,7 +854,7 @@ const Header = () => {
                           </p>
                         </Link>
                         <Link
-                          href="/insight/case-study"
+                          href="/industry/projects"
                           onClick={() => setShowMenu(false)}
                         >
                           <p className="ml-9 text-sm py-[20px] hover:text-[#E45F11]">
@@ -930,7 +930,7 @@ const Header = () => {
                           </p>
                         </Link>
                         <Link
-                          href="/industry/projects"
+                          href="/insight/case-study"
                           onClick={() => setShowMenu(false)}
                         >
                           <p className="ml-9 text-sm py-[20px] hover:text-[#E45F11]">
