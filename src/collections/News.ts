@@ -79,7 +79,22 @@ export const News: CollectionConfig = {
         description: "Author of this news article",
       },
     },
+    {
+      name: "reportUrl",
+      type: "text",
+      admin: {
+        description: "External link to the full report (optional)",
+        placeholder: "https://example.com/report.pdf",
+      },
+    },
+    {
+      name: "reportDocument",
+      type: "upload",
+      relationTo: "media",
+      admin: {
+        description:
+          "Upload a report document (PDF, DOC, etc.) - Use this OR Report URL above",
+      },
+    },
   ],
 };
-
-
